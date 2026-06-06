@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213734507663",
+    "project_id": "fixit-home-services-aae51",
+    "storage_bucket": "fixit-home-services-aae51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213734507663:android:39772be016662cb4205cfa",
+        "android_client_info": {
+          "package_name": "com.example.home_services_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBPuRawnuZHGdZ5BqCYm2j1TY9RRr5v5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
